@@ -105,7 +105,7 @@ Talent IQ is a comprehensive coding interview platform designed to streamline te
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/shivraj-yadav/InterviewOS.git
+   git clone https://github.com/YashMahajan1/InterviewOS.git
    cd InterviewOS
    ```
 
@@ -242,14 +242,6 @@ InterviewOS/
 - `PUT /api/sessions/:id` - Update session
 - `DELETE /api/sessions/:id` - Delete session
 
-### Chat
-- `GET /api/chat/:sessionId` - Get chat messages for session
-- `POST /api/chat/:sessionId` - Send message in session
-
-### Health Check
-- `GET /api/health` - Backend health status
-- `GET /api/inngest/health` - Inngest health status
-
 ### Data Models
 
 #### User
@@ -278,29 +270,7 @@ InterviewOS/
 
 Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
 
-### How to Contribute
-
-1. **Fork the Project**
-   ```bash
-   git clone https://github.com/your-username/InterviewOS.git
-   ```
-
-2. **Create your Feature Branch**
-   ```bash
-   git checkout -b feature/AmazingFeature
-   ```
-
-3. **Commit your Changes**
-   ```bash
-   git commit -m 'Add some AmazingFeature'
-   ```
-
-4. **Push to the Branch**
-   ```bash
-   git push origin feature/AmazingFeature
-   ```
-
-5. **Open a Pull Request**
+#
 
 ### Development Guidelines
 - Follow the existing code style and conventions
@@ -308,10 +278,3 @@ Contributions are what make the open-source community such an amazing place to l
 - Add tests for new features
 - Update documentation as needed
 - Ensure all tests pass before submitting
-
-
-**Made with ❤️ by [Shivraj Yadav](https://github.com/shivraj-yadav)**
-
-[⭐ Star this repo](https://github.com/shivraj-yadav/InterviewOS) if it helped you!
-
-</div>
