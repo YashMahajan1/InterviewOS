@@ -309,10 +309,6 @@ Contributions are what make the open-source community such an amazing place to l
 - Update documentation as needed
 - Ensure all tests pass before submitting
 
-## 📝 License
-
-This project is licensed under the ISC License. See the [LICENSE](LICENSE) file for details.
-
 
 **Made with ❤️ by [Shivraj Yadav](https://github.com/shivraj-yadav)**
 
