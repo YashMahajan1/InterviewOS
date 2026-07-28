@@ -313,22 +313,6 @@ Contributions are what make the open-source community such an amazing place to l
 
 This project is licensed under the ISC License. See the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
-
-- [Clerk](https://clerk.com) for providing excellent authentication services
-- [Stream](https://getstream.io) for video and chat infrastructure
-- [Monaco Editor](https://microsoft.github.io/monaco-editor/) for the powerful code editor
-- [Tailwind CSS](https://tailwindcss.com) for the utility-first CSS framework
-- [React](https://reactjs.org) for the amazing UI library
-
-## 📞 Contact
-
-- **Project Link**: [https://github.com/shivraj-yadav/InterviewOS](https://github.com/shivraj-yadav/InterviewOS)
-- **Issues**: [GitHub Issues](https://github.com/shivraj-yadav/InterviewOS/issues)
-
----
-
-<div align="center">
 
 **Made with ❤️ by [Shivraj Yadav](https://github.com/shivraj-yadav)**
 
